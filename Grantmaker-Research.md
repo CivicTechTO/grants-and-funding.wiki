@@ -79,6 +79,18 @@ These are lists of grantmakers that previous funded relevant organizations.
 |Peter and Melanie Munk Charitable Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$30,000|2012|
 |RBC Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$13,000|2012|
 
+#### Churchill Society for the Advancement of Parliamentary Democracy
+
+|Funder|Recipient Organization|Area|Location|Amount|Year|
+|-----|----------------------|----|--------|-----|-----|
+|Hal Jackman Foundation|Churchill Society for the Advancement of Parliamentary Democracy |Civics|Toronto (Ontario)|$3,830|2014|
+|The Linda Frum & Howard Sokolowski Charitable Foundation|Churchill Society for the Advancement of Parliamentary Democracy |Civics|Toronto (Ontario)|$2,000|2014|
+|Wellington Financial Lp Charitable Foundation|Churchill Society for the Advancement of Parliamentary Democracy |Civics|Toronto (Ontario)|$1,382|2014|
+|The Wilson Foundation|International Churchill Society Canada |Cultural Heritage|Burlington (Ontario)|$7,000|2013|
+|The W. Garfield Weston Foundation|International Churchill Society Canada |Cultural Heritage|Burlington (Ontario)|$35,000|2012|
+|The Wilson Foundation|International Churchill Society Canada |Cultural Heritage|Burlington (Ontario)|$5,000|2012|
+|The CGOV Foundation|International Churchill Society |Heritage Conservation|Oakville (Ontario)|$5,000|2012|
+
 <sup>[1]: Access is available for free from any library branch computer.</sup>
 
 <!-- Links -->
