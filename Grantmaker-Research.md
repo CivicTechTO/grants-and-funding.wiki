@@ -3,7 +3,7 @@ All information pulled from [Imagine Canada's Grant Connect database][grant-conn
 * Gill  Ratcliffe Foundation
 * [Hal Jackman Foundation](https://gist.github.com/patcon/ca0f1c369418336c4ae703d3613710ea)
 
-### Funder of "Civic" causes:
+### Funders of "Civic" Causes
 
 |Funder Name|Match|Upcoming Deadline|Open to Funding Requests|Capacity|
 |-----------|-----|-------------------|------------------|-------------|
