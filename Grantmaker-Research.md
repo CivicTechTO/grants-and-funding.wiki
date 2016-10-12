@@ -3,7 +3,7 @@ All information pulled from [Imagine Canada's Grant Connect database][grant-conn
 * Gill  Ratcliffe Foundation
 * [Hal Jackman Foundation](https://gist.github.com/patcon/ca0f1c369418336c4ae703d3613710ea)
 
-### Funders by Category
+## Funders by Category
 
 The following grantmakers fund things in Toronto related to:
 
@@ -55,7 +55,29 @@ The following grantmakers fund things in Toronto related to:
 |Community Forward Fund Assistance Corporation|Good||Yes|Small|
 |The Appleton Charitable Foundation|Good||Unknown|Small|
 |R.H. McRae Family Charitable Foundation|Good||No|Small|
-|Galloway Foundation Good Unknown Small|
+|Galloway Foundation|Good||Unknown|Small|
+
+## Previous Gifts
+
+These are lists of grantmakers that previous funded relevant organizations.
+
+#### Centre for Civic Engagement
+
+|Funder|Recipient Organization|Area|Location|Amount|Year|
+|------|----------------------|----|--------|-------|----|
+|RBC Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$39,200|2015|
+|RBC Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$44,750|2014|
+|The Rotman Family Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$20,000|2014|
+|Hal Jackman Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$4,100|2014|
+|Hal Jackman Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$2,000|2014|
+|The MacMillan Family Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$1,000|2014|
+|BMO Financial Group|Centre for Civic Engagement |Civics|Toronto (Ontario)||2014|
+|The Rotman Family Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$30,000|2013|
+|Peter and Melanie Munk Charitable Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$30,000|2013|
+|The Ira Gluskin and Maxine Granovsky Gluskin Charitable Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$7,500|2013|
+|The Rotman Family Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$30,000|2012|
+|Peter and Melanie Munk Charitable Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$30,000|2012|
+|RBC Foundation|Centre for Civic Engagement |Civics|Toronto (Ontario)|$13,000|2012|
 
 <sup>[1]: Access is available for free from any library branch computer.</sup>
 
